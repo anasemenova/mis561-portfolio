@@ -48,15 +48,13 @@ I build dashboards that answer one business question and make the recommendation
 
 - **[IMDb: Brand Standard Dashboard Redesign](https://public.tableau.com/app/profile/anastasiia.semenova2944/viz/DataPlusMovies2000-2023_17954125335240/ExploratoryDashboard)**: rebrands a dashboard with IMDb's palette, fonts and logo placement, checked for WebAIM AA contrast.
 
-- **[PASTE GETTING STARTED WORKBOOK TITLE](PASTE URL)**: my first Tableau dashboard from the course.
-
 - **[Keystone Insights work sample and pitch deck (Adobe Express)](adobe/)**: a one-page data story and a product pitch for my own analytics firm, built in Adobe Express with generative AI.
 
 ---
 
 ## Training and Credentials
 
-- **Microsoft Power BI (DataCamp):** Introduction to Power BI, Introduction to DAX in Power BI, Data Visualization in Power BI. [Certificates](power-bi/) · [Power BI story on Tableau Public](PASTE POWER BI STORY URL)
+- **Microsoft Power BI (DataCamp):** Introduction to Power BI, Introduction to DAX in Power BI, Data Visualization in Power BI. [Certificates](power-bi/) · [Power BI story on Tableau Public](https://public.tableau.com/app/profile/anastasiia.semenova2944/viz/PowerBITrainingCertifications_17904864317360/PowerBIStory)
 
 - **Adobe Express:** Data Storytelling and Product Pitch trainings and badges. [Certificates and badges](adobe/)
 
