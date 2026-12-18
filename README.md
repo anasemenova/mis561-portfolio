@@ -70,8 +70,3 @@ I build dashboards that answer one business question and make the recommendation
 
 I use AI as a fast second opinion: critiquing my dashboards against the Storytelling with Data framework, drafting first versions of text, and checking my work for gaps. I decide what to accept, and I never let it produce or change my numbers; every figure comes from my own analysis in Excel and Tableau. [See how I work with AI](ai/)
 
----
-
-## Course Log (MIS 561 Data Visualization, Fall 2026)
-
-PASTE YOUR OLD DATED README ENTRIES HERE
