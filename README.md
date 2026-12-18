@@ -4,7 +4,7 @@
 
 **Aspiring Financial / Business Analyst** · M.S. Business Analytics, University of Arizona (May 2027) · B.A. Computer Science & Economics, Boston University
 
-I build dashboards that answer one business question and make the recommendation obvious to the person who has to decide. My background combines M&A support, Excel modeling and valuation from my Finance and Operations internship at Afore Insurance Services with the visualization and storytelling skills from my MSBA. As a D1 basketball player and former team captain, I'm used to working under pressure as part of a team.
+I build dashboards that answer one business question and make the recommendation obvious to the person who has to decide. My background combines M&A support, Excel modeling and valuation from my internship experience with the visualization and storytelling skills from my MSBA.
 
 [Tableau Public](https://public.tableau.com/app/profile/anastasiia.semenova2944) · [LinkedIn](https://www.linkedin.com/in/anasemenova/)
 
@@ -46,9 +46,7 @@ I build dashboards that answer one business question and make the recommendation
 
 ## More Work
 
-- **[Bear Down Bank: Contactless Card Replacement Plan](PASTE PT. 3 URL)**: identifies which non-contactless cards belong in one early-replacement batch and what it will cost.
-
-- **[IMDb: Brand Standard Dashboard Redesign](PASTE BRAND STANDARD URL)**: rebrands a dashboard with IMDb's palette, fonts and logo placement, checked for WebAIM AA contrast.
+- **[IMDb: Brand Standard Dashboard Redesign](https://public.tableau.com/app/profile/anastasiia.semenova2944/viz/DataPlusMovies2000-2023_17954125335240/ExploratoryDashboard)**: rebrands a dashboard with IMDb's palette, fonts and logo placement, checked for WebAIM AA contrast.
 
 - **[PASTE GETTING STARTED WORKBOOK TITLE](PASTE URL)**: my first Tableau dashboard from the course.
 
